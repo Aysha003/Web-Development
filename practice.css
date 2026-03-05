@@ -1,0 +1,32 @@
+
+h1 {
+    color: red;
+}
+h2 {
+    color: green;
+}
+h3 {
+    color: yellow;
+}
+.logo{
+    font-size: 25px;
+    color: rgb(241, 87, 87);
+
+}
+.navbar{
+    height: 60px;
+    background-color: black;
+    padding: 5px;
+    border:10px ;
+    border-style: solid;
+    border-color: rgb(187, 190, 187);
+}
+span {
+    margin-right: 300px;
+    color:white;
+    font-size: 15px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
